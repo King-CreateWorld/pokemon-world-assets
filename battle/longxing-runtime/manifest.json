@@ -4872,6 +4872,16 @@
       "bytes": 184364,
       "sha256": "a4b89287067dcd4900f33257830400a0da62d3546224c091b76737294b65240a"
     },
+    "battle-move-fx/sounds/1389.wav": {
+      "path": "battle/longxing-runtime/battle-move-fx/sounds/1389.wav",
+      "bytes": 599084,
+      "sha256": "3db353ca191de5f360926d0a26a7b9b9a2b4c59f7279bfe41a47b7a0b1808307"
+    },
+    "battle-move-fx/sounds/1390.wav": {
+      "path": "battle/longxing-runtime/battle-move-fx/sounds/1390.wav",
+      "bytes": 307244,
+      "sha256": "68cd6ee1c0e2a89f84b87c747ec1b17e4ad088164b9db9e0bf879d078aaa2bea"
+    },
     "battle-move-fx/sounds/1424.wav": {
       "path": "battle/longxing-runtime/battle-move-fx/sounds/1424.wav",
       "bytes": 215084,
