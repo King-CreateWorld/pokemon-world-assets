@@ -4844,8 +4844,8 @@
     },
     "battle-move-fx/index.json": {
       "path": "battle/longxing-runtime/battle-move-fx/index.json",
-      "bytes": 10852,
-      "sha256": "8bcda1cd761d845a16981168729d5fe912657c1219330ac572551b6d66b6316a"
+      "bytes": 10979,
+      "sha256": "55ee174f221d2b7237e460efd5dc379559fd480f21d9d62fb1cadf9fc76b5b08"
     },
     "battle-move-fx/sounds/1379.wav": {
       "path": "battle/longxing-runtime/battle-move-fx/sounds/1379.wav",
