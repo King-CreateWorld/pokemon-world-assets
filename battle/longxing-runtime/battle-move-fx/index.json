@@ -13427,6 +13427,1455 @@
           ]
         }
       ]
+    },
+    "245": {
+      "source": "particle/auto/245.vfx",
+      "controllers": [
+        {
+          "class": "com.badlogic.gdx.graphics.g3d.particles.ParticleControllerExt",
+          "aps": 245,
+          "aps_texture_range": {
+            "active": false,
+            "lowMin": 1,
+            "lowMax": 1
+          },
+          "repeat_x": false,
+          "repeat_y": false,
+          "mix": false,
+          "avg": false,
+          "trailController": -1,
+          "name": "APS[245] #1",
+          "emitter": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.emitters.RegularEmitter",
+            "minParticleCount": 0,
+            "maxParticleCount": 20,
+            "continous": false,
+            "emission": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 125,
+              "highMax": 125,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            },
+            "delay": {
+              "active": false,
+              "lowMin": 0,
+              "lowMax": 0
+            },
+            "duration": {
+              "active": true,
+              "lowMin": 160,
+              "lowMax": 160
+            },
+            "life": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 368,
+              "highMax": 368,
+              "relative": false,
+              "scaling": [
+                1,
+                1,
+                1
+              ],
+              "timeline": [
+                0,
+                1
+              ]
+            },
+            "lifeOffset": {
+              "active": false,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 0,
+              "highMax": 0,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            }
+          },
+          "influencers": [
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.SpawnInfluencerExt",
+              "spawnShape": {
+                "class": "com.badlogic.gdx.graphics.g3d.particles.values.EllipseSpawnShapeValueExt",
+                "active": false,
+                "xOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "yOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "zOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "seed": {
+                  "active": true,
+                  "value": 1
+                },
+                "spawnWidthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0.027923584,
+                  "highMax": 0.027923584,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnHeightValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0.027923584,
+                  "highMax": 0.027923584,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnDepthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "edges": true,
+                "side": "both",
+                "evenCount": {
+                  "active": false,
+                  "value": 0
+                },
+                "evenAngleBonus": {
+                  "active": false,
+                  "value": 0
+                }
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ColorInfluencer$Single",
+              "alpha": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 1,
+                "highMax": 1,
+                "relative": false,
+                "scaling": [
+                  0,
+                  0.75,
+                  0.75,
+                  0
+                ],
+                "timeline": [
+                  0,
+                  0.5219608,
+                  0.49196082,
+                  1
+                ]
+              },
+              "color": {
+                "active": false,
+                "colors": [
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  0.0727451,
+                  0.6666667,
+                  0.99,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsInfluencerExt",
+              "velocities": [
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$PolarAccelerationExt",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 5.747919,
+                    "highMax": 5.747919,
+                    "relative": false,
+                    "scaling": [
+                      1,
+                      0
+                    ],
+                    "timeline": [
+                      0,
+                      1
+                    ]
+                  },
+                  "thetaValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  },
+                  "phiValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  },
+                  "dir": {
+                    "x": 1
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$CentripetalAccelerationExt",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0.09553329,
+                    "highMax": 0.09553329,
+                    "relative": false,
+                    "scaling": [
+                      1,
+                      0
+                    ],
+                    "timeline": [
+                      0,
+                      1
+                    ]
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$ProjectedDirection",
+                  "isGlobal": false
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$VectorPathModifier",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  },
+                  "vectorArray": [
+                    {
+                      "pos": {
+                        "y": -0.2
+                      },
+                      "offset": {},
+                      "modifier": 1
+                    },
+                    {
+                      "pos": {
+                        "y": -0.2
+                      },
+                      "offset": {},
+                      "modifier": 2
+                    }
+                  ],
+                  "isContinuous": false,
+                  "pathType": 0,
+                  "rotateTarget": false,
+                  "spawnOnly": false,
+                  "randByIdx": false,
+                  "useSpawnPosition": true,
+                  "ease": {
+                    "class": "aurelienribon.tweenengine.equations.Linear$1"
+                  },
+                  "degree": {
+                    "active": false,
+                    "value": 0
+                  },
+                  "speed": {
+                    "active": false,
+                    "value": 1
+                  }
+                }
+              ],
+              "damp": {
+                "active": false,
+                "value": 0.8125
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ControllerSpawnInfluencer",
+              "spawnType": {
+                "active": false,
+                "value": 0
+              },
+              "spawnAdjustment": {
+                "z": 0.1
+              },
+              "rotationAdjustment": {
+                "y": 90
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ScaleXYInfluencer",
+              "valuex": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 0.008510045,
+                "highMax": 0.008510045,
+                "relative": false,
+                "scaling": [
+                  1,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  1
+                ]
+              },
+              "valuey": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 2.857143,
+                "highMax": 2.857143,
+                "relative": false,
+                "scaling": [
+                  0,
+                  0.050561525,
+                  0.050561525,
+                  0.12192383
+                ],
+                "timeline": [
+                  0,
+                  0.547875,
+                  0.69821876,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.RegionInfluencer$Single",
+              "regions": [
+                {
+                  "u2": 1,
+                  "v2": 1,
+                  "halfInvAspectRatio": 0.5
+                }
+              ]
+            }
+          ],
+          "renderer": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.renderers.BillboardRendererExt"
+          },
+          "texture": "aps/245-1.png",
+          "textureSize": [
+            64,
+            64
+          ]
+        },
+        {
+          "class": "com.badlogic.gdx.graphics.g3d.particles.ParticleControllerExt",
+          "aps": 245,
+          "aps_texture_range": {
+            "active": false,
+            "lowMin": 0,
+            "lowMax": 0
+          },
+          "repeat_x": false,
+          "repeat_y": false,
+          "mix": false,
+          "avg": false,
+          "trailController": -1,
+          "name": "APS[245] #2",
+          "emitter": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.emitters.RegularEmitter",
+            "minParticleCount": 0,
+            "maxParticleCount": 1,
+            "continous": false,
+            "emission": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 63,
+              "highMax": 63,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            },
+            "delay": {
+              "active": true,
+              "lowMin": 1040,
+              "lowMax": 1040
+            },
+            "duration": {
+              "active": true,
+              "lowMin": 16,
+              "lowMax": 16
+            },
+            "life": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 640,
+              "highMax": 640,
+              "relative": false,
+              "scaling": [
+                1,
+                1,
+                1
+              ],
+              "timeline": [
+                0,
+                1
+              ]
+            },
+            "lifeOffset": {
+              "active": false,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 0,
+              "highMax": 0,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            }
+          },
+          "influencers": [
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.SpawnInfluencerExt",
+              "spawnShape": {
+                "class": "com.badlogic.gdx.graphics.g3d.particles.values.PointSpawnShapeValueExt",
+                "active": false,
+                "xOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "yOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "zOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "seed": {
+                  "active": false,
+                  "value": 257154926632205
+                },
+                "spawnWidthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnHeightValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnDepthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "edges": false
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ColorInfluencer$Single",
+              "alpha": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 1,
+                "highMax": 1,
+                "relative": false,
+                "scaling": [
+                  0,
+                  0.75,
+                  0.75,
+                  0
+                ],
+                "timeline": [
+                  0,
+                  0.2552941,
+                  0.6801961,
+                  1
+                ]
+              },
+              "color": {
+                "active": false,
+                "colors": [
+                  1,
+                  0.90588236,
+                  1,
+                  1,
+                  0.90588236,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsInfluencerExt",
+              "velocities": [
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$RandomInitialRotation",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": -359.9945,
+                    "lowMax": -359.9945,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsModifier$Rotational2D",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                }
+              ],
+              "damp": {
+                "active": false,
+                "value": 1
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ControllerSpawnInfluencer",
+              "spawnType": {
+                "active": false,
+                "value": 0
+              },
+              "spawnAdjustment": {
+                "y": -0.2,
+                "z": 0.1
+              },
+              "rotationAdjustment": {
+                "y": 90
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ScaleXYInfluencer",
+              "valuex": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 2.8041294,
+                "highMax": 2.8041294,
+                "relative": false,
+                "scaling": [
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512
+                ],
+                "timeline": [
+                  0,
+                  0.16333334,
+                  0.17,
+                  0.33333334,
+                  0.265625,
+                  0.42895836,
+                  0.43562502,
+                  0.5989584,
+                  0.53125,
+                  0.69458336,
+                  0.70125,
+                  0.8645834
+                ]
+              },
+              "valuey": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 2.857143,
+                "highMax": 2.857143,
+                "relative": false,
+                "scaling": [
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512
+                ],
+                "timeline": [
+                  0,
+                  0.16333334,
+                  0.17,
+                  0.33333334,
+                  0.265625,
+                  0.42895836,
+                  0.43562502,
+                  0.5989584,
+                  0.53125,
+                  0.69458336,
+                  0.70125,
+                  0.8645834
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.RegionInfluencer$Single",
+              "regions": [
+                {
+                  "u2": 1,
+                  "v2": 1,
+                  "halfInvAspectRatio": 0.5
+                }
+              ]
+            }
+          ],
+          "renderer": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.renderers.BillboardRendererExt"
+          },
+          "texture": "aps/245-0.png",
+          "textureSize": [
+            64,
+            64
+          ]
+        },
+        {
+          "class": "com.badlogic.gdx.graphics.g3d.particles.ParticleControllerExt",
+          "aps": 245,
+          "aps_texture_range": {
+            "active": false,
+            "lowMin": 0,
+            "lowMax": 0
+          },
+          "repeat_x": false,
+          "repeat_y": false,
+          "mix": false,
+          "avg": false,
+          "trailController": -1,
+          "name": "APS[245] #3",
+          "emitter": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.emitters.RegularEmitter",
+            "minParticleCount": 0,
+            "maxParticleCount": 1,
+            "continous": false,
+            "emission": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 63,
+              "highMax": 63,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            },
+            "delay": {
+              "active": true,
+              "lowMin": 288,
+              "lowMax": 288
+            },
+            "duration": {
+              "active": true,
+              "lowMin": 16,
+              "lowMax": 16
+            },
+            "life": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 640,
+              "highMax": 640,
+              "relative": false,
+              "scaling": [
+                1,
+                1,
+                1
+              ],
+              "timeline": [
+                0,
+                1
+              ]
+            },
+            "lifeOffset": {
+              "active": false,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 0,
+              "highMax": 0,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            }
+          },
+          "influencers": [
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.SpawnInfluencerExt",
+              "spawnShape": {
+                "class": "com.badlogic.gdx.graphics.g3d.particles.values.EllipseSpawnShapeValueExt",
+                "active": false,
+                "xOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "yOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "zOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "seed": {
+                  "active": true,
+                  "value": 1
+                },
+                "spawnWidthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0.19519043,
+                  "highMax": 0.19519043,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnHeightValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0.19519043,
+                  "highMax": 0.19519043,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnDepthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "edges": true,
+                "side": "both",
+                "evenCount": {
+                  "active": false,
+                  "value": 0
+                },
+                "evenAngleBonus": {
+                  "active": false,
+                  "value": 0
+                }
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ColorInfluencer$Single",
+              "alpha": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 1,
+                "highMax": 1,
+                "relative": false,
+                "scaling": [
+                  0,
+                  0.75,
+                  0.75,
+                  0
+                ],
+                "timeline": [
+                  0,
+                  0.2552941,
+                  0.6801961,
+                  1
+                ]
+              },
+              "color": {
+                "active": false,
+                "colors": [
+                  1,
+                  0.90588236,
+                  1,
+                  1,
+                  0.90588236,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsInfluencerExt",
+              "velocities": [
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$RandomInitialRotation",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": -359.9945,
+                    "lowMax": -359.9945,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsModifier$Rotational2D",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$CircuralMotion",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": -9335.391,
+                    "highMax": -9335.391,
+                    "relative": false,
+                    "scaling": [
+                      0,
+                      1
+                    ],
+                    "timeline": [
+                      0,
+                      1
+                    ]
+                  },
+                  "thetaValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  },
+                  "phiValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  },
+                  "type": 2
+                }
+              ],
+              "damp": {
+                "active": false,
+                "value": 1
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ControllerSpawnInfluencer",
+              "spawnType": {
+                "active": false,
+                "value": 0
+              },
+              "spawnAdjustment": {
+                "y": -0.2,
+                "z": 0.1
+              },
+              "rotationAdjustment": {
+                "y": 90
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ScaleXYInfluencer",
+              "valuex": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 5.1426477,
+                "highMax": 5.1426477,
+                "relative": false,
+                "scaling": [
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512
+                ],
+                "timeline": [
+                  0,
+                  0.16333334,
+                  0.17,
+                  0.33333334,
+                  0.265625,
+                  0.42895836,
+                  0.43562502,
+                  0.5989584,
+                  0.53125,
+                  0.69458336,
+                  0.70125,
+                  0.8645834
+                ]
+              },
+              "valuey": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 3.428432,
+                "highMax": 3.428432,
+                "relative": false,
+                "scaling": [
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512,
+                  0.13381347,
+                  0.11999512,
+                  0.11999512,
+                  0.11999512
+                ],
+                "timeline": [
+                  0,
+                  0.16333334,
+                  0.17,
+                  0.33333334,
+                  0.265625,
+                  0.42895836,
+                  0.43562502,
+                  0.5989584,
+                  0.53125,
+                  0.69458336,
+                  0.70125,
+                  0.8645834
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.RegionInfluencer$Single",
+              "regions": [
+                {
+                  "u2": 1,
+                  "v2": 1,
+                  "halfInvAspectRatio": 0.5
+                }
+              ]
+            }
+          ],
+          "renderer": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.renderers.BillboardRendererExt"
+          },
+          "texture": "aps/245-0.png",
+          "textureSize": [
+            64,
+            64
+          ]
+        },
+        {
+          "class": "com.badlogic.gdx.graphics.g3d.particles.ParticleControllerExt",
+          "aps": 245,
+          "aps_texture_range": {
+            "active": false,
+            "lowMin": 0,
+            "lowMax": 0
+          },
+          "repeat_x": false,
+          "repeat_y": false,
+          "mix": false,
+          "avg": false,
+          "trailController": -1,
+          "name": "APS[245] #4",
+          "emitter": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.emitters.RegularEmitter",
+            "minParticleCount": 0,
+            "maxParticleCount": 1,
+            "continous": false,
+            "emission": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 63,
+              "highMax": 63,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            },
+            "delay": {
+              "active": true,
+              "lowMin": 640,
+              "lowMax": 640
+            },
+            "duration": {
+              "active": true,
+              "lowMin": 16,
+              "lowMax": 16
+            },
+            "life": {
+              "active": true,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 544,
+              "highMax": 544,
+              "relative": false,
+              "scaling": [
+                1,
+                1,
+                1
+              ],
+              "timeline": [
+                0,
+                1
+              ]
+            },
+            "lifeOffset": {
+              "active": false,
+              "lowMin": 0,
+              "lowMax": 0,
+              "highMin": 0,
+              "highMax": 0,
+              "relative": false,
+              "scaling": [
+                1
+              ],
+              "timeline": [
+                0
+              ]
+            }
+          },
+          "influencers": [
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.SpawnInfluencerExt",
+              "spawnShape": {
+                "class": "com.badlogic.gdx.graphics.g3d.particles.values.PointSpawnShapeValueExt",
+                "active": false,
+                "xOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "yOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "zOffsetValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0
+                },
+                "seed": {
+                  "active": false,
+                  "value": 257154928062633
+                },
+                "spawnWidthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnHeightValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "spawnDepthValue": {
+                  "active": false,
+                  "lowMin": 0,
+                  "lowMax": 0,
+                  "highMin": 0,
+                  "highMax": 0,
+                  "relative": false,
+                  "scaling": [
+                    1
+                  ],
+                  "timeline": [
+                    0
+                  ]
+                },
+                "edges": false
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ColorInfluencer$Single",
+              "alpha": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 1,
+                "highMax": 1,
+                "relative": false,
+                "scaling": [
+                  0,
+                  0.75,
+                  0.75,
+                  0
+                ],
+                "timeline": [
+                  0,
+                  0.12196078,
+                  0.69980395,
+                  1
+                ]
+              },
+              "color": {
+                "active": false,
+                "colors": [
+                  1,
+                  0.90588236,
+                  1,
+                  1,
+                  0.90588236,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsInfluencerExt",
+              "velocities": [
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.DynamicsModifierExt$RandomInitialRotation",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": -359.9945,
+                    "lowMax": -359.9945,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                },
+                {
+                  "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.DynamicsModifier$Rotational2D",
+                  "isGlobal": false,
+                  "strengthValue": {
+                    "active": false,
+                    "lowMin": 0,
+                    "lowMax": 0,
+                    "highMin": 0,
+                    "highMax": 0,
+                    "relative": false,
+                    "scaling": [
+                      1
+                    ],
+                    "timeline": [
+                      0
+                    ]
+                  }
+                }
+              ],
+              "damp": {
+                "active": false,
+                "value": 1
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ControllerSpawnInfluencer",
+              "spawnType": {
+                "active": false,
+                "value": 0
+              },
+              "spawnAdjustment": {
+                "y": -0.2,
+                "z": 0.1
+              },
+              "rotationAdjustment": {
+                "y": 90
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.ScaleXYInfluencer",
+              "valuex": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 5.1426477,
+                "highMax": 5.1426477,
+                "relative": false,
+                "scaling": [
+                  0.13381347,
+                  0.05649414,
+                  0.05649414,
+                  0.10112305
+                ],
+                "timeline": [
+                  0,
+                  0.501,
+                  0.499,
+                  1
+                ]
+              },
+              "valuey": {
+                "active": false,
+                "lowMin": 0,
+                "lowMax": 0,
+                "highMin": 0.3428432,
+                "highMax": 0.3428432,
+                "relative": false,
+                "scaling": [
+                  1,
+                  1
+                ],
+                "timeline": [
+                  0,
+                  1
+                ]
+              }
+            },
+            {
+              "class": "com.badlogic.gdx.graphics.g3d.particles.influencers.RegionInfluencer$Single",
+              "regions": [
+                {
+                  "u2": 1,
+                  "v2": 1,
+                  "halfInvAspectRatio": 0.5
+                }
+              ]
+            }
+          ],
+          "renderer": {
+            "class": "com.badlogic.gdx.graphics.g3d.particles.renderers.BillboardRendererExt"
+          },
+          "texture": "aps/245-0.png",
+          "textureSize": [
+            64,
+            64
+          ]
+        }
+      ]
     }
   },
   "sounds": {
@@ -13538,6 +14987,14 @@
     "1454": {
       "rel": "battle-move-fx/sounds/1454.wav",
       "frames": 48960
+    },
+    "1410": {
+      "rel": "battle-move-fx/sounds/1410.wav",
+      "frames": 39360
+    },
+    "1441": {
+      "rel": "battle-move-fx/sounds/1441.wav",
+      "frames": 34560
     }
   }
 }
