@@ -4844,8 +4844,8 @@
     },
     "battle-move-fx/index.json": {
       "path": "battle/longxing-runtime/battle-move-fx/index.json",
-      "bytes": 361714,
-      "sha256": "2afe0bf3141e7245b63ed8073d67cf6eed1ff1f7df804f5ccd47d53bd8de9371"
+      "bytes": 391944,
+      "sha256": "2ff3fbc1ae373523d2f11cfebcfcae44fc457b7bc7085933866cf16d31cb724c"
     },
     "battle-move-fx/sounds/1379.wav": {
       "path": "battle/longxing-runtime/battle-move-fx/sounds/1379.wav",
@@ -5326,6 +5326,26 @@
       "path": "battle/longxing-runtime/battle-move-fx/sounds/1449.wav",
       "bytes": 215084,
       "sha256": "89c127abb7fa0187122c359b46f80957442c284922672db62aa48e6e04b882c9"
+    },
+    "battle-move-fx/sounds/1454.wav": {
+      "path": "battle/longxing-runtime/battle-move-fx/sounds/1454.wav",
+      "bytes": 195884,
+      "sha256": "d214dd10a0036b64d6657e0c2902971f35a016bb6ddbd9f5855daee6fed9e063"
+    },
+    "battle-move-fx/aps/201-0.png": {
+      "path": "battle/longxing-runtime/battle-move-fx/aps/201-0.png",
+      "bytes": 872,
+      "sha256": "bded92ec7f8bfc19773198b92e30eca850d64234d978bb25faa45ebb4e2a7c7b"
+    },
+    "battle-move-fx/aps/201-1.png": {
+      "path": "battle/longxing-runtime/battle-move-fx/aps/201-1.png",
+      "bytes": 1110,
+      "sha256": "3f0afa5ca2b751d18d6b2bfef4d85a0c751173bc875c634e54f0149158be85a6"
+    },
+    "battle-move-fx/aps/201-2.png": {
+      "path": "battle/longxing-runtime/battle-move-fx/aps/201-2.png",
+      "bytes": 587,
+      "sha256": "3349a8a7611f0f9e9675ad79efefb9f3b9c1a65764224c8e9db32940798d7524"
     }
   }
 }
